@@ -4,26 +4,48 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Hapus Akun — BioJelan</title>
-  <meta name="description" content="Cara menghapus akun BioJelan dan data terkait, dari dalam aplikasi atau lewat email. How to delete your BioJelan account and associated data.">
+  <meta name="description" content="Cara menghapus akun BioJelan dan data terkait, dari dalam aplikasi atau lewat email.">
   <link rel="stylesheet" href="../style.css">
 </head>
-<body>
+<body
+  data-title-id="Hapus Akun — BioJelan"
+  data-title-en="Delete Account — BioJelan"
+  data-description-id="Cara menghapus akun BioJelan dan data terkait, dari dalam aplikasi atau lewat email."
+  data-description-en="How to delete your BioJelan account and associated data, in the app or by email.">
   <header>
-    <nav class="site-nav">
+    <nav class="site-nav" aria-label="BioJelan">
       <a class="brand" href="../">BioJelan</a>
-        <a class="nav-link" href="../">Beranda</a>
-        <a class="nav-link" href="../privacy-policy/">Kebijakan Privasi</a>
-        <a class="nav-link active" href="../delete-account/">Hapus Akun</a>
+      <a class="nav-link" href="../">
+        <span data-lang="id">Beranda</span>
+        <span data-lang="en" hidden>Home</span>
+      </a>
+      <a class="nav-link" href="../privacy-policy/">
+        <span data-lang="id">Kebijakan Privasi</span>
+        <span data-lang="en" hidden>Privacy Policy</span>
+      </a>
+      <a class="nav-link active" href="../delete-account/">
+        <span data-lang="id">Hapus Akun</span>
+        <span data-lang="en" hidden>Delete Account</span>
+      </a>
+      <div class="language-switcher" role="group" aria-label="Language / Bahasa">
+        <button type="button" data-set-lang="id" aria-pressed="true">ID</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
     </nav>
-    <div class="header-inner">
+    <div class="header-inner" data-lang="id">
       <span class="badge">BioJelan Mobile</span>
       <h1>Hapus Akun BioJelan</h1>
       <p>Terakhir diperbarui: 28 Desember 2026</p>
     </div>
+    <div class="header-inner" data-lang="en" hidden>
+      <span class="badge">BioJelan Mobile</span>
+      <h1>Delete Your BioJelan Account</h1>
+      <p>Last updated: 28 December 2026</p>
+    </div>
   </header>
 
   <main>
-    <article class="card">
+    <article class="card" data-lang="id">
       <p class="intro">
         Halaman ini menjelaskan cara menghapus akun <strong>BioJelan</strong> dan data yang terkait
         dengan akun Anda. BioJelan adalah aplikasi pencatatan transaksi jual-beli dan penjemputan
@@ -62,6 +84,7 @@
         <li>data akun dan profil, seperti nama lengkap, alamat email, nomor telepon, dan peran pengguna;</li>
         <li>khusus Agen: alamat dan koordinat lokasi pengepulan/toko, jam dan hari operasional, serta informasi rekening bank;</li>
         <li>token sesi login, cache profil, dan data lokal lain di perangkat Anda;</li>
+        <li>foto bukti transaksi atau penjemputan yang terhubung langsung dengan akun Anda, kecuali yang wajib kami simpan;</li>
         <li>data lain yang terhubung langsung dengan akun Anda dan tidak wajib kami simpan.</li>
       </ul>
 
@@ -82,11 +105,10 @@
         <p><strong>Pengelola:</strong> BioJelan</p>
         <p><strong>Email Kontak:</strong> <a href="mailto:biojelan.id@gmail.com">biojelan.id@gmail.com</a></p>
       </div>
+    </article>
 
-      <hr class="lang-divider">
-
-      <h2>Delete Your BioJelan Account (English)</h2>
-      <p>
+    <article class="card" data-lang="en" hidden>
+      <p class="intro">
         This page explains how to delete your <strong>BioJelan</strong> account and the data
         associated with it. BioJelan is a used cooking oil transaction and pickup app connecting
         <strong>Clients</strong> (sellers), <strong>Agents</strong> (collectors), and
@@ -124,6 +146,7 @@
         <li>account and profile data, such as full name, email address, phone number, and user role;</li>
         <li>for Agents: collection/store address and coordinates, operating hours and days, and bank account information;</li>
         <li>login session tokens, profile cache, and other local data on your device;</li>
+        <li>transaction or pickup proof photos directly linked to your account, except where we are required to retain them;</li>
         <li>other data directly linked to your account that we are not required to retain.</li>
       </ul>
 
@@ -146,8 +169,10 @@
     </article>
 
     <footer>
-      &copy; 2026 BioJelan. Seluruh hak cipta dilindungi.
+      <span data-lang="id">&copy; 2026 BioJelan. Seluruh hak cipta dilindungi.</span>
+      <span data-lang="en" hidden>&copy; 2026 BioJelan. All rights reserved.</span>
     </footer>
   </main>
+  <script src="../language.js"></script>
 </body>
 </html>

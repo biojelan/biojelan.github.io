@@ -7,23 +7,45 @@
   <meta name="description" content="Dokumen resmi BioJelan: Kebijakan Privasi dan cara menghapus akun aplikasi BioJelan.">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body
+  data-title-id="BioJelan — Kebijakan Privasi &amp; Hapus Akun"
+  data-title-en="BioJelan — Privacy Policy &amp; Delete Account"
+  data-description-id="Dokumen resmi BioJelan: Kebijakan Privasi dan cara menghapus akun aplikasi BioJelan."
+  data-description-en="Official BioJelan documents: Privacy Policy and how to delete a BioJelan account.">
   <header>
-    <nav class="site-nav">
+    <nav class="site-nav" aria-label="BioJelan">
       <a class="brand" href="./">BioJelan</a>
-        <a class="nav-link active" href="./">Beranda</a>
-        <a class="nav-link" href="privacy-policy/">Kebijakan Privasi</a>
-        <a class="nav-link" href="delete-account/">Hapus Akun</a>
+      <a class="nav-link active" href="./">
+        <span data-lang="id">Beranda</span>
+        <span data-lang="en" hidden>Home</span>
+      </a>
+      <a class="nav-link" href="privacy-policy/">
+        <span data-lang="id">Kebijakan Privasi</span>
+        <span data-lang="en" hidden>Privacy Policy</span>
+      </a>
+      <a class="nav-link" href="delete-account/">
+        <span data-lang="id">Hapus Akun</span>
+        <span data-lang="en" hidden>Delete Account</span>
+      </a>
+      <div class="language-switcher" role="group" aria-label="Language / Bahasa">
+        <button type="button" data-set-lang="id" aria-pressed="true">ID</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
     </nav>
-    <div class="header-inner">
+    <div class="header-inner" data-lang="id">
       <span class="badge">BioJelan Mobile</span>
       <h1>BioJelan</h1>
       <p>Kebijakan Privasi &amp; Pengelolaan Akun</p>
     </div>
+    <div class="header-inner" data-lang="en" hidden>
+      <span class="badge">BioJelan Mobile</span>
+      <h1>BioJelan</h1>
+      <p>Privacy Policy &amp; Account Management</p>
+    </div>
   </header>
 
   <main>
-    <article class="card">
+    <article class="card" data-lang="id">
       <p class="intro">
         <strong>BioJelan</strong> adalah aplikasi pencatatan transaksi jual-beli dan penjemputan
         minyak jelantah yang menghubungkan <strong>Klien</strong> (penjual), <strong>Agen</strong>
@@ -44,9 +66,32 @@
       </div>
     </article>
 
+    <article class="card" data-lang="en" hidden>
+      <p class="intro">
+        <strong>BioJelan</strong> is a used cooking oil transaction and pickup app connecting
+        <strong>Clients</strong> (sellers), <strong>Agents</strong> (collectors), and
+        <strong>Drivers</strong> (who collect oil for the processing plant). This page contains the
+        official documents concerning privacy and BioJelan user account management.
+      </p>
+      <div class="menu-grid">
+        <a class="menu-card" href="privacy-policy/">
+          <h2>Privacy Policy</h2>
+          <p>How BioJelan collects, uses, stores, and protects user information.</p>
+          <span class="go">Read the Privacy Policy &rarr;</span>
+        </a>
+        <a class="menu-card" href="delete-account/">
+          <h2>Delete Account</h2>
+          <p>How to delete a BioJelan account and its associated data, in the app or by email.</p>
+          <span class="go">See how to delete an account &rarr;</span>
+        </a>
+      </div>
+    </article>
+
     <footer>
-      &copy; 2026 BioJelan. Seluruh hak cipta dilindungi.
+      <span data-lang="id">&copy; 2026 BioJelan. Seluruh hak cipta dilindungi.</span>
+      <span data-lang="en" hidden>&copy; 2026 BioJelan. All rights reserved.</span>
     </footer>
   </main>
+  <script src="language.js"></script>
 </body>
 </html>

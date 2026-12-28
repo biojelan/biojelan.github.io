@@ -7,23 +7,45 @@
   <meta name="description" content="Kebijakan Privasi aplikasi mobile BioJelan untuk transaksi jual-beli dan penjemputan minyak jelantah.">
   <link rel="stylesheet" href="../style.css">
 </head>
-<body>
+<body
+  data-title-id="Kebijakan Privasi — BioJelan"
+  data-title-en="Privacy Policy — BioJelan"
+  data-description-id="Kebijakan Privasi aplikasi mobile BioJelan untuk transaksi jual-beli dan penjemputan minyak jelantah."
+  data-description-en="Privacy Policy for the BioJelan mobile app for used cooking oil transactions and pickups.">
   <header>
-    <nav class="site-nav">
+    <nav class="site-nav" aria-label="BioJelan">
       <a class="brand" href="../">BioJelan</a>
-        <a class="nav-link" href="../">Beranda</a>
-        <a class="nav-link active" href="../privacy-policy/">Kebijakan Privasi</a>
-        <a class="nav-link" href="../delete-account/">Hapus Akun</a>
+      <a class="nav-link" href="../">
+        <span data-lang="id">Beranda</span>
+        <span data-lang="en" hidden>Home</span>
+      </a>
+      <a class="nav-link active" href="../privacy-policy/">
+        <span data-lang="id">Kebijakan Privasi</span>
+        <span data-lang="en" hidden>Privacy Policy</span>
+      </a>
+      <a class="nav-link" href="../delete-account/">
+        <span data-lang="id">Hapus Akun</span>
+        <span data-lang="en" hidden>Delete Account</span>
+      </a>
+      <div class="language-switcher" role="group" aria-label="Language / Bahasa">
+        <button type="button" data-set-lang="id" aria-pressed="true">ID</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
     </nav>
-    <div class="header-inner">
+    <div class="header-inner" data-lang="id">
       <span class="badge">BioJelan Mobile</span>
       <h1>Kebijakan Privasi</h1>
-      <p>Terakhir diperbarui: 17 Desember 2026</p>
+      <p>Terakhir diperbarui: 28 Desember 2026</p>
+    </div>
+    <div class="header-inner" data-lang="en" hidden>
+      <span class="badge">BioJelan Mobile</span>
+      <h1>Privacy Policy</h1>
+      <p>Last updated: 28 December 2026</p>
     </div>
   </header>
 
   <main>
-    <article class="card">
+    <article class="card" data-lang="id">
       <p class="intro">
         Kebijakan Privasi ini menjelaskan bagaimana <strong>BioJelan</strong> ("kami") mengumpulkan,
         menggunakan, menyimpan, dan melindungi informasi pengguna saat menggunakan aplikasi mobile
@@ -48,8 +70,9 @@
         <li>
           <strong>Data Transaksi &amp; Penjemputan:</strong> Riwayat transaksi minyak jelantah (volume
           dalam liter, harga per liter, total nilai transaksi, status persetujuan/pembatalan, catatan
-          transaksi, dan waktu transaksi) serta status penjemputan (pickup). Untuk transaksi tamu
-          (tanpa akun), Agen dapat mencatat nama dan nomor telepon tamu pada catatan transaksi.
+          transaksi, dan waktu transaksi), status penjemputan (pickup), serta foto bukti transaksi
+          atau penjemputan yang diunggah pengguna. Untuk transaksi tamu (tanpa akun), Agen dapat
+          mencatat nama dan nomor telepon tamu pada catatan transaksi.
         </li>
         <li>
           <strong>Data Lokal di Perangkat:</strong> Token sesi login, salinan cache profil agar
@@ -93,8 +116,8 @@
       </p>
       <p>
         Informasi yang relevan dalam satu alur transaksi atau penjemputan (seperti nama, nomor telepon,
-        dan alamat Agen) hanya ditampilkan kepada pihak terkait (Klien, Agen, Driver, dan admin Kilang)
-        demi kelancaran operasional layanan.
+        alamat Agen, dan foto bukti) hanya ditampilkan kepada pihak terkait (Klien, Agen, Driver, dan
+        admin Kilang) demi kelancaran operasional layanan.
       </p>
 
       <h2>5. Keamanan &amp; Penyimpanan Data</h2>
@@ -154,9 +177,144 @@
       </div>
     </article>
 
+    <article class="card" data-lang="en" hidden>
+      <p class="intro">
+        This Privacy Policy explains how <strong>BioJelan</strong> ("we") collects, uses, stores, and
+        protects user information when you use the <strong>BioJelan</strong> mobile application (the
+        "App"). BioJelan is a used cooking oil transaction and pickup app connecting
+        <strong>Clients</strong> (sellers), <strong>Agents</strong> (collectors), and
+        <strong>Drivers</strong> (who collect oil for the processing plant).
+      </p>
+
+      <h2>1. Information We Collect</h2>
+      <p>We only collect the data needed for the App's main features to work:</p>
+      <ul>
+        <li>
+          <strong>Account &amp; Identity Information:</strong> Full name, email address, phone number,
+          password (for authentication only; never stored on the device), account ID, and user role
+          (Client, Agent, or Driver).
+        </li>
+        <li>
+          <strong>Agent Profile Information (Agents only):</strong> Collection/store address, store
+          location coordinates, operating hours and days, and bank account information (bank name and
+          account number) for operational records.
+        </li>
+        <li>
+          <strong>Transaction &amp; Pickup Data:</strong> Used cooking oil transaction history (volume
+          in liters, price per liter, total transaction value, approval/cancellation status, transaction
+          notes, and transaction time), pickup status, and transaction or pickup proof photos uploaded
+          by users. For guest transactions (without an account), an Agent may record the guest's name
+          and phone number in the transaction notes.
+        </li>
+        <li>
+          <strong>Local Device Data:</strong> Login session token, a cached copy of the profile so the
+          App can still open when the connection is interrupted, local transaction notification history,
+          and display preferences (light/dark theme and language).
+        </li>
+      </ul>
+
+      <h2>2. Data We Do Not Collect</h2>
+      <div class="callout">
+        The BioJelan App does <strong>not</strong> track device GPS location in real time, does
+        <strong>not</strong> display ads, and does <strong>not</strong> use third-party analytics or
+        tracking SDKs.
+      </div>
+      <ul>
+        <li>
+          <strong>No GPS tracking:</strong> The App does not request device location permission
+          (<code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code>). Route navigation
+          buttons only open the external Google Maps app toward an Agent/processing plant address or
+          coordinates.
+        </li>
+        <li>
+          <strong>No ads &amp; third-party trackers:</strong> The App contains no advertising or
+          third-party tracking SDKs.
+        </li>
+      </ul>
+
+      <h2>3. How We Use Information</h2>
+      <p>The information collected is used solely to:</p>
+      <ul>
+        <li>Create, verify, and manage user accounts (Clients, Agents, and Drivers).</li>
+        <li>Display Agent locations to Clients and visitors (guest mode).</li>
+        <li>Record, verify, and complete used cooking oil transactions and pickups between roles.</li>
+        <li>Display transaction status update notifications in the App.</li>
+        <li>Keep accounts secure and prevent misuse of the service.</li>
+      </ul>
+
+      <h2>4. Sharing Information with Others</h2>
+      <p>
+        We do <strong>not sell</strong> or <strong>share</strong> users' personal data with advertisers
+        or third parties for marketing purposes.
+      </p>
+      <p>
+        Information relevant to a transaction or pickup flow (such as name, phone number, Agent address,
+        and proof photos) is only shown to the related parties (Client, Agent, Driver, and processing
+        plant admin) to support service operations.
+      </p>
+
+      <h2>5. Data Security &amp; Storage</h2>
+      <ul>
+        <li>All data communication between the App and BioJelan servers is encrypted in transit using <strong>HTTPS/TLS</strong>.</li>
+        <li>Automatic system backup (<code>allowBackup</code>) is disabled on Android devices to protect local session data.</li>
+        <li>Session data and local cache are removed from the device when the user logs out or deletes their account.</li>
+      </ul>
+
+      <h2 id="delete-account">6. User Rights &amp; Account Deletion</h2>
+      <p>
+        You can view and update your profile data and change your password at any time through the
+        <strong>Profile</strong> menu in the App.
+      </p>
+      <div class="callout-warn">
+        <strong>How to Delete Your BioJelan Account:</strong>
+        <ol style="margin-top: 8px; margin-bottom: 0;">
+          <li>
+            <strong>In the App:</strong> Open the <strong>Profile</strong> tab &rarr; select
+            <strong>Delete account</strong> &rarr; type the confirmation word requested &rarr; tap
+            <strong>Delete my account</strong>. Your account and all local session data will be
+            permanently deleted.
+          </li>
+          <li>
+            <strong>By Email:</strong> If you cannot access the App, send an account deletion request to
+            <a href="mailto:biojelan.id@gmail.com">biojelan.id@gmail.com</a> from your registered email
+            address. Requests are processed within 7 business days.
+          </li>
+        </ol>
+      </div>
+      <p>
+        Full account deletion guidance is available on the <a href="../delete-account/">Delete Account</a> page.
+      </p>
+      <p>
+        <em>Note:</em> Certain transaction history data may be retained on our servers on a limited
+        basis where required for operational accounting or applicable legal obligations.
+      </p>
+
+      <h2>7. Children's Privacy</h2>
+      <p>
+        This App is intended for users aged <strong>18 and over</strong> (business and operational
+        users) and is not directed at children under 13. We do not knowingly collect personal data
+        from children under 13.
+      </p>
+
+      <h2>8. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. Any changes will be shown on this page by
+        updating the "Last updated" date at the top.
+      </p>
+
+      <h2>9. Contact Us</h2>
+      <p>If you have questions about this Privacy Policy or how your data is handled, please contact us:</p>
+      <div class="contact-box">
+        <p><strong>Operator:</strong> BioJelan</p>
+        <p><strong>Contact Email:</strong> <a href="mailto:biojelan.id@gmail.com">biojelan.id@gmail.com</a></p>
+      </div>
+    </article>
+
     <footer>
-      &copy; 2026 BioJelan. Seluruh hak cipta dilindungi.
+      <span data-lang="id">&copy; 2026 BioJelan. Seluruh hak cipta dilindungi.</span>
+      <span data-lang="en" hidden>&copy; 2026 BioJelan. All rights reserved.</span>
     </footer>
   </main>
+  <script src="../language.js"></script>
 </body>
 </html>
